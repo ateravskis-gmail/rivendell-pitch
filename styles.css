@@ -15,7 +15,7 @@
     --color-text-light: #666;
     --color-bg: #fafafa;
     --color-white: #ffffff;
-    --font-serif: 'Cormorant Garamond', serif;
+    --font-serif: 'Cinzel', serif;
     --font-sans: 'Inter', sans-serif;
     --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
@@ -132,15 +132,15 @@ body {
 }
 
 .nav-logo {
-    font-family: var(--font-serif);
-    font-size: 1.5rem;
-    font-weight: 600;
-    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    letter-spacing: 0.5px;
     position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo img {
+    height: 2.5rem;
+    width: auto;
+    object-fit: contain;
 }
 
 .nav-menu {
@@ -158,6 +158,10 @@ body {
     transition: var(--transition);
     position: relative;
     padding: 0.5rem 0;
+}
+
+.nav-menu a.nav-cta {
+    padding: 1rem 2.75rem !important;
 }
 
 .nav-menu a::after {
@@ -185,12 +189,12 @@ body {
     background: linear-gradient(135deg, #d4af37 0%, #f4d03f 50%, #d4af37 100%);
     background-size: 200% 200%;
     color: var(--color-white) !important;
-    padding: 1rem 2.25rem;
+    padding: 1rem 2.75rem;
     border-radius: 10px;
     transition: all 0.3s ease;
     position: relative;
     overflow: hidden;
-    font-weight: 600;
+    font-weight: 400;
     font-size: 0.95rem;
     box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2);
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -356,8 +360,8 @@ body {
 
 .hero-title {
     font-family: var(--font-serif);
-    font-size: clamp(4rem, 10vw, 8rem);
-    font-weight: 700;
+    font-size: clamp(3rem, 7.5vw, 6rem);
+    font-weight: 500;
     line-height: 1;
     letter-spacing: -2px;
     margin: 0;
@@ -426,7 +430,7 @@ body {
     background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-gold) 100%);
     color: var(--color-white);
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 400;
     font-size: 1.2rem;
     border-radius: 12px;
     transition: var(--transition);
@@ -531,8 +535,8 @@ body {
 
 .section-title {
     font-family: var(--font-serif);
-    font-size: clamp(3rem, 6vw, 5.5rem);
-    font-weight: 700;
+    font-size: clamp(2.25rem, 4.5vw, 4.125rem);
+    font-weight: 500;
     background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -857,7 +861,7 @@ body {
 .investment-label {
     font-size: 0.95rem;
     color: var(--color-text-light);
-    font-weight: 600;
+    font-weight: 400;
     text-transform: uppercase;
     letter-spacing: 2px;
 }
@@ -866,6 +870,8 @@ body {
 .initiatives-section {
     background: linear-gradient(180deg, #fafafa 0%, #ffffff 100%);
     position: relative;
+    padding-bottom: 0;
+    overflow: hidden;
 }
 
 .initiatives-intro {
@@ -1027,13 +1033,14 @@ body {
 
 .card-4-wrapper {
     margin-bottom: 0;
-    padding-bottom: 0;
+    padding-bottom: 4rem;
+    overflow: visible;
 }
 
 .card-4-bg-image {
-    top: -4rem;
-    height: calc(100% + 4rem);
-    min-height: calc(100% + 4rem);
+    top: 0;
+    height: calc(100% + 6rem);
+    min-height: calc(100% + 6rem);
 }
 
 /* Background images for cards 2, 3, and 4 */
@@ -1230,8 +1237,8 @@ body {
 
 .initiative-title {
     font-family: var(--font-serif);
-    font-size: 3rem;
-    font-weight: 700;
+    font-size: 2.25rem;
+    font-weight: 500;
     background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -1335,7 +1342,7 @@ body {
     color: white;
     padding: 1.5rem 1rem 1rem;
     font-size: 0.9rem;
-    font-weight: 600;
+    font-weight: 400;
     transform: translateY(100%);
     transition: var(--transition);
 }
@@ -1461,8 +1468,8 @@ body {
 
 .modal-info h3 {
     font-family: var(--font-serif);
-    font-size: 2rem;
-    font-weight: 600;
+    font-size: 1.5rem;
+    font-weight: 400;
     margin-bottom: 1rem;
     background: linear-gradient(135deg, #ffffff 0%, var(--color-gold) 100%);
     -webkit-background-clip: text;
@@ -1535,8 +1542,8 @@ body {
 
 .contact-title {
     font-family: var(--font-serif);
-    font-size: clamp(3rem, 6vw, 5.5rem);
-    font-weight: 700;
+    font-size: clamp(2.25rem, 4.5vw, 4.125rem);
+    font-weight: 500;
     margin-bottom: 2rem;
     line-height: 1.2;
     background: linear-gradient(135deg, #ffffff 0%, var(--color-gold) 100%);
@@ -1778,7 +1785,7 @@ body {
 
 @media (max-width: 480px) {
     .hero-title {
-        font-size: 3rem;
+        font-size: 2.25rem;
     }
 
     .title-line:last-child {
@@ -1790,7 +1797,7 @@ body {
     }
 
     .section-title {
-        font-size: 2.5rem;
+        font-size: 1.875rem;
     }
 
     .content-text {
@@ -1807,7 +1814,7 @@ body {
     }
 
     .initiative-title {
-        font-size: 2rem;
+        font-size: 1.5rem;
     }
 
     .bg-image-section {
